@@ -7,15 +7,15 @@ originalImg.style.width = imgBox.offsetWidth + "px";
 
 let isDragging = false;
 
-slider.addEventListener("mousedown", () => {
+slider.addEventListener("pointerdown", () => {
     isDragging = true;
 });
 
-document.addEventListener("mouseup", () => {
+document.addEventListener("pointerup", () => {
     isDragging = false;
 })
 
-document.addEventListener("mousemove", (e) => {
+document.addEventListener("pointermove", (e) => {
     if(!isDragging){
         return;
     }
